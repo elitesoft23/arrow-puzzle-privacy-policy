@@ -1,46 +1,377 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Arrow Puzzle: Gravity Drift | EliteSoft23</title>
+  <meta name="description" content="Official Privacy Policy and Terms for Arrow Puzzle: Gravity Drift (com.elitesoft23.arrowpuzzle) by EliteSoft23. 100% offline spatial logic puzzle game with zero ads, zero tracking, and zero personal data collection." />
+  <meta property="og:title" content="Privacy Policy — Arrow Puzzle: Gravity Drift" />
+  <meta property="og:description" content="Zero ads, zero tracking, zero data collection. Read the privacy commitment for Arrow Puzzle: Gravity Drift by EliteSoft23." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <style>
+    :root {
+      --bg: #f6fafd;
+      --surface: #ffffff;
+      --surface-soft: #ebf5fc;
+      --border: #d2e4f3;
+      --text-primary: #0d2b5b;
+      --text-secondary: #4a6588;
+      --accent: #00b86b;
+      --accent-cyan: #00b8d9;
+      --shadow: 0 12px 32px rgba(13, 43, 91, 0.08);
+    }
 
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1623;
+        --surface: #172132;
+        --surface-soft: #202e44;
+        --border: #2b3c57;
+        --text-primary: #f1f5f9;
+        --text-secondary: #94a3b8;
+        --accent: #00c853;
+        --accent-cyan: #38bdf8;
+        --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+      }
+    }
 
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+    * {
+      box-sizing: border-box;
+    }
 
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="$FLUTTER_BASE_HREF">
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
 
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+    .top-bar {
+      background: linear-gradient(135deg, rgba(0, 200, 83, 0.12), rgba(0, 184, 217, 0.12));
+      border-bottom: 1px solid var(--border);
+      padding: 40px 20px 36px;
+      text-align: center;
+    }
 
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="arrow_drift">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+    .brand-header {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+    .app-logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      border: 2px solid var(--border);
+      object-fit: cover;
+      background: #ffffff;
+    }
 
-  <title>arrow_drift</title>
-  <link rel="manifest" href="manifest.json">
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 620px;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .meta-pill {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 12px;
+    }
+
+    main {
+      max-width: 820px;
+      margin: -18px auto 48px;
+      padding: 0 18px;
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-card strong {
+      display: block;
+      font-size: 14px;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .highlight-card span {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(22px, 4vw, 38px);
+      box-shadow: var(--shadow);
+    }
+
+    section + section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 0 20px 36px;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+  </style>
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
+  <header class="top-bar">
+    <div class="brand-header">
+      <img class="app-logo" src="logo.png" alt="Arrow Puzzle: Gravity Drift Logo" width="96" height="96" />
+      <span class="badge">Privacy Policy &amp; Terms</span>
+      <h1>Arrow Puzzle: Gravity Drift</h1>
+      <p class="subtitle">
+        A minimalist, offline-first spatial logic puzzle game developed and published by <strong>EliteSoft23</strong>.
+      </p>
+      <div class="meta-pills">
+        <span class="meta-pill">Package: <code>com.elitesoft23.arrowpuzzle</code></span>
+        <span class="meta-pill">Version: 1.0.0</span>
+        <span class="meta-pill">Effective Date: December 1, 2026</span>
+      </div>
+    </div>
+  </header>
 
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
+  <main>
+    <div class="highlight-grid" aria-label="Privacy Highlights">
+      <div class="highlight-card">
+        <strong>Zero Personal Data Collected</strong>
+        <span>We never collect, transmit, rent, or sell your personal information.</span>
+      </div>
+      <div class="highlight-card">
+        <strong>100% Offline Gameplay</strong>
+        <span>No user accounts, no cloud tracking, and no third-party ad or analytics SDKs.</span>
+      </div>
+      <div class="highlight-card">
+        <strong>On-Device Save Control</strong>
+        <span>All level progress, coins, and themes stay locally on your device.</span>
+      </div>
+    </div>
+
+    <article class="policy-card" id="privacy">
+      <section>
+        <h2>1. Overview &amp; Commitment</h2>
+        <p>
+          <strong>EliteSoft23</strong> built <strong>Arrow Puzzle: Gravity Drift</strong> (package ID
+          <code>com.elitesoft23.arrowpuzzle</code>) as a completely offline, ad-free logic puzzle experience.
+          Your privacy is respected by design: the application operates locally on your device without requiring
+          registration, login credentials, or remote server communication.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Information We Do Not Collect</h2>
+        <p>
+          In full alignment with our Google Play Data Safety declaration, <strong>Arrow Puzzle: Gravity Drift</strong>
+          does <strong>not</strong> collect, access, or share any personal or sensitive user data, including:
+        </p>
+        <ul>
+          <li>Personal identifiers (name, email address, phone number, or account user IDs).</li>
+          <li>Precise or approximate device location.</li>
+          <li>Advertising IDs, analytics events, behavioral profiling, or crash telemetry.</li>
+          <li>Contacts, photos, videos, microphone recordings, files, or calendar data.</li>
+          <li>Financial information or real-money payment records (the app contains no in-app purchases and no advertisements).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Local Storage on Your Device</h2>
+        <p>
+          To provide seamless gameplay across sessions, the app stores non-personal game state strictly inside your
+          device's local application sandbox using standard Android <code>SharedPreferences</code> and a local save file
+          (<code>player_progress.json</code>):
+        </p>
+        <ul>
+          <li><strong>Campaign Progression:</strong> Highest unlocked level (Levels 1–500), per-level best star ratings, and move counts.</li>
+          <li><strong>In-Game Virtual Coins &amp; Unlocks:</strong> Offline coin balance earned from clearing levels or daily in-app supply, plus unlocked board and arrow themes.</li>
+          <li><strong>Visual &amp; Audio Preferences:</strong> Selected app brightness mode (Light/Dark/System), board theme, multi-color arrow toggle, dot grid visibility, and music/SFX mute preferences.</li>
+        </ul>
+        <p>
+          This local data never leaves your device and is never transmitted to EliteSoft23 or any third party.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. App Permissions &amp; Third-Party SDKs</h2>
+        <p>
+          The production release of <strong>Arrow Puzzle: Gravity Drift</strong> requests <strong>zero</strong> dangerous
+          or sensitive Android runtime permissions (no location, camera, notifications, contacts, microphone, or external
+          storage permissions).
+        </p>
+        <p>
+          The app contains <strong>zero advertising networks</strong>, <strong>zero third-party analytics SDKs</strong>,
+          and <strong>zero social tracking libraries</strong>. Local audio playback and preference persistence rely solely
+          on standard offline Flutter plugins (<code>audioplayers</code> and <code>shared_preferences</code>) operating
+          exclusively on bundled assets and local storage.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Data Retention &amp; Deletion Rights</h2>
+        <p>
+          Because we do not collect or store any data on external servers, no remote account deletion request is required.
+          You maintain complete control over your local save data and may permanently erase it at any time by:
+        </p>
+        <ul>
+          <li>Opening the app and selecting <strong>Settings &rarr; Reset Progress</strong> to clear all level records, stars, coins, and theme unlocks immediately.</li>
+          <li>Clearing the app's storage in Android System Settings or uninstalling the application.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Children's Privacy</h2>
+        <p>
+          <strong>Arrow Puzzle: Gravity Drift</strong> does not knowingly collect any personal information from anyone,
+          including children under the age of 13. Because zero personal data is collected or transmitted by the app, it
+          complies cleanly with applicable children's privacy standards.
+        </p>
+      </section>
+
+      <section id="terms">
+        <h2>7. Terms of Service &amp; Attribution</h2>
+        <p>
+          <strong>Arrow Puzzle: Gravity Drift</strong> is provided free of charge for personal, non-commercial entertainment.
+          All in-game coins are purely virtual, offline progression tokens with zero real-world monetary value and cannot
+          be traded, transferred, or redeemed for cash.
+        </p>
+        <p>
+          Original Gravity Drift, Gravity Flip, Anti-Gravity Orbs, levels, UI, and game engine implementations are
+          &copy; 2026 EliteSoft23. Concept inspired by the open-source arrow puzzle genre (MIT License, <code>gtxPrime/arrow-escape</code>).
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Policy Updates &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy if future versions of the app introduce new features. Any updates will be
+          posted on this page with an updated effective date.
+        </p>
+        <div class="contact-box">
+          <strong>Developer Contact</strong><br />
+          Publisher: EliteSoft23<br />
+          Application: Arrow Puzzle: Gravity Drift (<code>com.elitesoft23.arrowpuzzle</code>)<br />
+          Email: <a href="mailto:elitesoft23@gmail.com">elitesoft23@gmail.com</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 EliteSoft23. All rights reserved. &bull; Arrow Puzzle: Gravity Drift
+  </footer>
 </body>
 </html>
